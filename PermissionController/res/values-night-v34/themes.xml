@@ -18,6 +18,12 @@
 <resources>
     <style name="Theme.PermissionRationaleDialog"
            parent="@android:style/Theme.DeviceDefault.Dialog">
-        <item name="android:colorBackground">@color/google_grey_800</item>
+        <item name="android:colorBackground">@android:color/system_surface_container_high_dark</item>
+    </style>
+
+    <style name="Theme.PermissionGrantDialog"
+           parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:colorBackground">@android:color/system_surface_container_high_dark</item>
+        <item name="android:divider">@drawable/list_divider</item>
     </style>
 </resources>

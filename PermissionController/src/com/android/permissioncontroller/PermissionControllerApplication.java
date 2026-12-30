@@ -33,6 +33,7 @@ import com.android.permissioncontroller.permission.utils.Utils;
 import com.android.permissioncontroller.privacysources.SafetyCenterAccessibilityListener;
 import com.android.permissioncontroller.role.model.RoleParserInitializer;
 import com.android.permissioncontroller.role.ui.SpecialAppAccessListActivity;
+import com.android.permissioncontroller.theme.ThemedPages;
 import com.android.role.controller.model.Role;
 import com.android.role.controller.model.Roles;
 
@@ -56,6 +57,9 @@ public final class PermissionControllerApplication extends Application {
         }
         if (Utils.isHealthPermissionUiEnabled()) {
             KotlinUtils.INSTANCE.addHealthPermissions(this);
+        }
+        if (SdkLevel.isAtLeastB() && DeviceUtils.isHandheld(this)) {
+            ThemedPages.install(this);
         }
     }
 

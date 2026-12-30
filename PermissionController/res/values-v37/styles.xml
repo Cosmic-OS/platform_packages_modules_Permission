@@ -23,7 +23,7 @@
         <item name="android:paddingHorizontal">24dp</item>
         <item name="android:paddingTop">24dp</item>
         <item name="android:paddingBottom">16dp</item>
-        <item name="android:background">@color/settingslib_materialColorSurfaceContainerHigh</item>
+        <item name="android:background">@android:color/transparent</item>
     </style>
 
     <style name="RequestAppInteractionAccessDialogContent">
@@ -115,7 +115,7 @@
         <item name="android:paddingHorizontal">@dimen/settingslib_expressive_space_small4</item>
         <item name="android:paddingTop">@dimen/settingslib_expressive_space_small4</item>
         <item name="android:paddingBottom">@dimen/settingslib_expressive_space_small4</item>
-        <item name="android:background">@color/settingslib_materialColorSurfaceContainerHigh</item>
+        <item name="android:background">@android:color/transparent</item>
     </style>
 
     <style name="RequestReadScreenContextDialogContent">
@@ -224,7 +224,7 @@
         <item name="android:paddingHorizontal">@dimen/settingslib_expressive_space_small4</item>
         <item name="android:paddingTop">@dimen/settingslib_expressive_space_small4</item>
         <item name="android:paddingBottom">@dimen/settingslib_expressive_space_small4</item>
-        <item name="android:background">@color/settingslib_materialColorSurfaceContainerHigh</item>
+        <item name="android:background">@android:color/transparent</item>
     </style>
 
     <style name="RequestLocationButtonPermissionsDialogContent">
